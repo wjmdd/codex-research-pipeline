@@ -1,0 +1,7 @@
+interface:
+  display_name: "Codex Research Pipeline"
+  short_description: "Discover, prove, verify, and package research"
+  brand_color: "#6D5EF7"
+  default_prompt: "Use $codex-research-pipeline to investigate an open problem, verify the result in Lean, and prepare a reviewable delivery package."
+policy:
+  allow_implicit_invocation: true

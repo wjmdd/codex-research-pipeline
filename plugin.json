@@ -1,0 +1,11 @@
+{
+  "name": "codex-research-pipeline",
+  "version": "0.1.0",
+  "type": "codex-skill",
+  "skill": "SKILL.md",
+  "ui": "ui/index.html",
+  "entrypoints": {
+    "leanCheck": "scripts/run_lean_check.py"
+  },
+  "license": "MIT"
+}
